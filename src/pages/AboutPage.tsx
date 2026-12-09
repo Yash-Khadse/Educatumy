@@ -218,7 +218,7 @@ const AboutPage: React.FC = () => {
                     Mrs. Satla Anusha
                   </h3>
                   <p className="text-gray-300 font-semibold mb-3">
-                    Co-Founder, EDUCATUMY
+                    Founder, EDUCATUMY
                   </p>
                   <div
                     ref={anushaDescRef}
