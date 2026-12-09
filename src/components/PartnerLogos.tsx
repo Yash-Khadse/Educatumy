@@ -5,7 +5,6 @@ const partners = [
   { name: "T-Hub", src: "/partners/thub.png", caption: "" },
 ];
 
-// White chips keep the full-colour logos legible on the dark theme.
 const PartnerLogos: React.FC<{ className?: string; size?: string }> = ({
   className = "justify-center",
   size = "h-20",
@@ -13,7 +12,7 @@ const PartnerLogos: React.FC<{ className?: string; size?: string }> = ({
   <ul className={`flex flex-wrap items-center gap-x-12 gap-y-5 ${className}`}>
     {partners.map(({ name, src, caption }) => (
       <li key={name} className="flex items-center gap-3">
-        <span className="bg-white rounded-xl p-2 shadow-lg shadow-black/30">
+        <span>
           <img src={src} alt={`${name} logo`} className={`${size} w-auto`} />
         </span>
         {caption && <span className="text-gray-300 text-sm font-medium">{caption}</span>}
