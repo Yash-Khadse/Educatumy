@@ -25,13 +25,6 @@ const ContactInfo: React.FC = () => {
             >
               educatumy@gmail.com
             </a>
-            <br />
-            <a
-              href="mailto:shiva.prasad923@gmail.com"
-              className="text-gray-300 hover:text-primary transition"
-            >
-              shiva.prasad923@gmail.com
-            </a>
           </div>
         </div>
 
