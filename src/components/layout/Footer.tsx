@@ -122,7 +122,9 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        <PartnerLogos className="mt-10 pt-8 border-t border-gray-800" size="h-10" />
+        <div className="mt-10 pt-8 border-t border-gray-800">
+          <PartnerLogos className="justify-center md:justify-start" size="h-14" />
+        </div>
 
         {/* Bottom Bar */}
         <div className="mt-10 pt-6 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">

@@ -117,7 +117,7 @@ const AboutPage: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-10 bg-black">
+      <section className="py-10 bg-dark-100 border-y border-gray-800">
         <div className="container">
           <PartnerLogos />
         </div>
