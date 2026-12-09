@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, Code, Users } from 'lucide-react';
 import { motion } from 'framer-motion';
+import PartnerLogos from '../components/PartnerLogos';
 
 const HomePage: React.FC = () => {
   return (
@@ -71,6 +72,12 @@ const HomePage: React.FC = () => {
               </Link>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-10 bg-dark-100 border-y border-gray-800">
+        <div className="container">
+          <PartnerLogos />
         </div>
       </section>
 
