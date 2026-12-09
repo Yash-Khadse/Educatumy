@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Users, Award, BookOpen, ArrowRight } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
-import founder from '../../public/anushasatla.jpeg'
+import founder from '../../public/anushasatla-avatar.jpeg'
 
 
 const AboutPage: React.FC = () => {
