@@ -109,7 +109,7 @@ const Footer: React.FC = () => {
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="h-5 w-5 text-primary shrink-0 mt-0.5" />
-                <span className="text-gray-400 text-sm">+91 9502390514</span>
+                <span className="text-gray-400 text-sm">+91 7032021430</span>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-primary shrink-0 mt-0.5" />
