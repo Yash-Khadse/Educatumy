@@ -10,6 +10,7 @@ import {
   
 } from "lucide-react";
 import logo from "../../../public/LOGO4.png"; 
+import PartnerLogos from "../PartnerLogos";
 
 const Footer: React.FC = () => {
   return (
@@ -120,6 +121,8 @@ const Footer: React.FC = () => {
             </ul>
           </div>
         </div>
+
+        <PartnerLogos className="mt-10 pt-8 border-t border-gray-800" size="h-10" />
 
         {/* Bottom Bar */}
         <div className="mt-10 pt-6 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">

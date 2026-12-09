@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Users, Award, BookOpen, ArrowRight } from 'lucide-react';
 import { useState, useEffect, useRef } from 'react';
+import PartnerLogos from '../components/PartnerLogos';
 import founder from '../../public/anushasatla-avatar.jpeg'
 
 
@@ -113,6 +114,12 @@ const AboutPage: React.FC = () => {
               </div>
             </motion.div>
           </div>
+        </div>
+      </section>
+
+      <section className="py-10 bg-black">
+        <div className="container">
+          <PartnerLogos />
         </div>
       </section>
 
