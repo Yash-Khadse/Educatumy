@@ -2,7 +2,7 @@ import React from "react";
 
 const partners = [
   { name: "MSME", src: "/partners/msme.svg", caption: "Registered MSME" },
-  { name: "T-Hub", src: "/partners/thub.png", caption: "" },
+  { name: "T-Hub", src: "/partners/thub.png", caption: "T-Hub Incubated" },
 ];
 
 const PartnerLogos: React.FC<{ className?: string; size?: string }> = ({
