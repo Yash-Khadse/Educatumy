@@ -3,6 +3,7 @@ import axios from "../utils/axiosAuth";
 import { toast, ToastContainer } from "react-toastify";
 import { useAuth } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
+import InternshipApplications from "../components/admin/InternshipApplications";
 
 const AdminPage: React.FC = () => {
   // Service form state
@@ -18,10 +19,10 @@ const AdminPage: React.FC = () => {
   const [selectedInquiry, setSelectedInquiry] = useState<any>(null); // update type to any for full object
   const [editServiceId, setEditServiceId] = useState<string | null>(null);
 
-  // Toggle state: "services" or "inquiries"
-  const [activeSection, setActiveSection] = useState<"services" | "inquiries">(
-    "services"
-  );
+  // Toggle state: "services", "inquiries" or "internships"
+  const [activeSection, setActiveSection] = useState<
+    "services" | "inquiries" | "internships"
+  >("services");
 
   // Fetch all inquiries and services
   useEffect(() => {
@@ -151,7 +152,7 @@ const AdminPage: React.FC = () => {
                 Services
               </button>
               <button
-                className={`px-6 py-2 rounded-r-lg font-semibold transition-colors duration-200 ${
+                className={`px-6 py-2 font-semibold transition-colors duration-200 ${
                   activeSection === "inquiries"
                     ? "bg-purple-600 text-white"
                     : "bg-gray-800 text-gray-300 hover:bg-gray-700"
@@ -159,6 +160,16 @@ const AdminPage: React.FC = () => {
                 onClick={() => setActiveSection("inquiries")}
               >
                 Inquiries
+              </button>
+              <button
+                className={`px-6 py-2 rounded-r-lg font-semibold transition-colors duration-200 ${
+                  activeSection === "internships"
+                    ? "bg-purple-600 text-white"
+                    : "bg-gray-800 text-gray-300 hover:bg-gray-700"
+                }`}
+                onClick={() => setActiveSection("internships")}
+              >
+                Internship Applications
               </button>
             </div>
           </div>
@@ -320,6 +331,8 @@ const AdminPage: React.FC = () => {
               </div>
             </section>
           )}
+
+          {activeSection === "internships" && <InternshipApplications />}
 
           {/* Inquiries Section */}
           {activeSection === "inquiries" && (

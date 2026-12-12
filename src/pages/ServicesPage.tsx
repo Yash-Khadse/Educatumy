@@ -196,10 +196,17 @@ const ServicesPage: React.FC = () => {
                   </h3>
                   <p className="text-gray-400 mb-6">{service.description}</p>
                   <Link
-                    to="/contact"
+                    to={
+                      service.category === "Internships"
+                        ? "/internship-registration"
+                        : "/contact"
+                    }
                     className="inline-flex items-center text-primary hover:text-primary/80"
                   >
-                    Inquire now <ArrowRight className="ml-2 h-4 w-4" />
+                    {service.category === "Internships"
+                      ? "Register now"
+                      : "Inquire now"}{" "}
+                    <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </motion.div>
               ))}
