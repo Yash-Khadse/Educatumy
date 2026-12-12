@@ -10,6 +10,7 @@ import MainLayout from './layouts/MainLayout';
 import HomePage from './pages/HomePage';
 import ServicesPage from './pages/ServicesPage';
 import AboutPage from './pages/AboutPage';
+import InternshipRegistrationPage from './pages/InternshipRegistrationPage';
 import AdminPage from './pages/AdminPage';
 import ContactPage from './pages/ContactPage';
 import NotFoundPage from './pages/NotFoundPage';
@@ -26,6 +27,7 @@ function App() {
           <Route path="/" element={<MainLayout />}>
             <Route index element={<HomePage />} />
             <Route path="/services" element={<ServicesPage />} />
+            <Route path="/internship-registration" element={<InternshipRegistrationPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route
               path="/admin"
